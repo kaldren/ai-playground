@@ -1,0 +1,11 @@
+[project]
+name = "langchain-lessons"
+version = "0.1.0"
+description = "Numbered lessons for learning LangChain, backed by Claude."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.7.0",
+    "langchain-anthropic>=1.9.1",
+    "python-dotenv>=1.2.4",
+]
