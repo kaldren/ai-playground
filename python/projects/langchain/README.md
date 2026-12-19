@@ -6,6 +6,7 @@ dependencies, so there is a single `pyproject.toml` here.
 | Lesson | What you learn |
 |---|---|
 | [001-basic-agent](001-basic-agent/) | Models, messages, and what `create_agent` gives you |
+| [002-agent-tools](002-agent-tools/) | Giving the agent functions to call, and the agent loop |
 
 ## Setup
 
