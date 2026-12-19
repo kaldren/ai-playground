@@ -16,3 +16,31 @@ ai-playground/
 - **dotnet/** — Contains the `AIPlayground` solution and any .NET projects/experiments.
 - **python/learn/** — Contains small, topic-focused Python examples.
 - **python/projects/** — Contains independently configured Python projects.
+
+## Python projects
+
+| Project | What it shows |
+|---|---|
+| [langchain-basics](python/projects/langchain-basics/) | LangChain agent that calls Python tools, using Claude |
+| [langgraph-workflow](python/projects/langgraph-workflow/) | LangGraph write, review and revise loop, using Claude |
+| [pydanticai-agent](python/projects/pydanticai-agent/) | PydanticAI agent with typed dependencies and output, using Claude |
+| [agent-framework](python/projects/agent-framework/) | Basic Microsoft Agent Framework agent on Microsoft Foundry |
+| [agent-observability](python/projects/agent-observability/) | Agent telemetry with Aspire Dashboard and Application Insights |
+| [rag-chatbot](python/projects/rag-chatbot/) | Retrieval-augmented chatbot (scaffold only) |
+| [mcp-server](python/projects/mcp-server/) | Empty placeholder |
+| [multi-agent-system](python/projects/multi-agent-system/) | Empty placeholder |
+
+## Adding a Python project
+
+Each project has its own dependencies and lock file, so frameworks can't
+conflict with each other.
+
+```sh
+cd python/projects
+uv init --bare <name>
+cd <name>
+uv add <packages>
+```
+
+Add a short `README.md` that says what it shows and how to run it, then add a
+row to the table above. Keep API keys in `.env`, which git ignores.

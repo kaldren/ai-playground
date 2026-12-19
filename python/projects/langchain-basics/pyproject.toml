@@ -1,0 +1,11 @@
+[project]
+name = "langchain-basics"
+version = "0.1.0"
+description = "A LangChain agent that calls Python tools, backed by Claude."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.7.0",
+    "langchain-anthropic>=1.9.1",
+    "python-dotenv>=1.2.4",
+]
