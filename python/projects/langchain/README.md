@@ -8,6 +8,25 @@ dependencies, so there is a single `pyproject.toml` here.
 | [001-basic-agent](001-basic-agent/) | Models, messages, and what `create_agent` gives you |
 | [002-agent-tools](002-agent-tools/) | Giving the agent functions to call, and the agent loop |
 | [003-memory](003-memory/) | Remembering a conversation with a checkpointer and threads |
+| [004-streaming](004-streaming/) | Showing answers and tool calls as they happen, in a real chat |
+
+## What comes next
+
+The order follows the [LangChain docs](https://docs.langchain.com/oss/python/langchain/overview),
+adjusted so each lesson builds on the one before.
+
+| Lesson | Topic |
+|---|---|
+| 005 | Structured output: get a typed Python object instead of text |
+| 006 | Runtime context: give tools the current user and other private data |
+| 007 | Middleware: change what happens around each model and tool call |
+| 008 | Human in the loop: approve risky tool calls before they run |
+| 009 | Context and guardrails: summarize long chats, block unwanted input |
+| 010 | Long-term memory: remember facts across conversations |
+| 011 | Retrieval (RAG): answer questions from your own documents |
+| 012 | MCP: use tools from external servers |
+| 013 | Multi-agent: split work between specialized agents |
+| 014 | Tracing and evaluation: see what an agent did and measure how well |
 
 ## Setup
 
