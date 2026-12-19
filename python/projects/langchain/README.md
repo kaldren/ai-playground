@@ -7,6 +7,7 @@ dependencies, so there is a single `pyproject.toml` here.
 |---|---|
 | [001-basic-agent](001-basic-agent/) | Models, messages, and what `create_agent` gives you |
 | [002-agent-tools](002-agent-tools/) | Giving the agent functions to call, and the agent loop |
+| [003-memory](003-memory/) | Remembering a conversation with a checkpointer and threads |
 
 ## Setup
 
