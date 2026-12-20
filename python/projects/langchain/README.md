@@ -9,6 +9,7 @@ dependencies, so there is a single `pyproject.toml` here.
 | [002-agent-tools](002-agent-tools/) | Giving the agent functions to call, and the agent loop |
 | [003-memory](003-memory/) | Remembering a conversation with a checkpointer and threads |
 | [004-streaming](004-streaming/) | Showing answers and tool calls as they happen, in a real chat |
+| [005-structured-output](005-structured-output/) | Getting a typed Python object back instead of text |
 
 ## What comes next
 
@@ -17,7 +18,6 @@ adjusted so each lesson builds on the one before.
 
 | Lesson | Topic |
 |---|---|
-| 005 | Structured output: get a typed Python object instead of text |
 | 006 | Runtime context: give tools the current user and other private data |
 | 007 | Middleware: change what happens around each model and tool call |
 | 008 | Human in the loop: approve risky tool calls before they run |
@@ -26,7 +26,8 @@ adjusted so each lesson builds on the one before.
 | 011 | Retrieval (RAG): answer questions from your own documents |
 | 012 | MCP: use tools from external servers |
 | 013 | Multi-agent: split work between specialized agents |
-| 014 | Tracing and evaluation: see what an agent did and measure how well |
+| 014 | Deep Agents: LangChain's ready-made agent with planning, files and subagents |
+| 015 | Tracing and evaluation: see what an agent did and measure how well |
 
 ## Setup
 
