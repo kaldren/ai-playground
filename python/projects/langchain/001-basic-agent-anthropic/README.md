@@ -1,10 +1,10 @@
-# 001: Basic agent
+# 001: Basic agent (Anthropic)
 
 The smallest possible agent: a model and a system prompt, with no tools.
 
 ```sh
-uv run python 001-basic-agent/main.py
-uv run python 001-basic-agent/main.py "Explain recursion"
+uv run python 001-basic-agent-anthropic/main.py
+uv run python 001-basic-agent-anthropic/main.py "Explain recursion"
 ```
 
 ## The ideas
