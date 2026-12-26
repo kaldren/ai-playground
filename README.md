@@ -23,6 +23,7 @@ ai-playground/
 |---|---|
 | [langchain](python/projects/langchain/) | Numbered lessons for learning LangChain step by step, using Claude |
 | [langchain-basics](python/projects/langchain-basics/) | LangChain agent that calls Python tools, using Claude |
+| [langgraph-basics](python/projects/langgraph-basics/) | LangGraph nodes and edges explained with a tiny graph, no model needed |
 | [langgraph](python/projects/langgraph/) | Six multi-agent architectures in LangGraph, using Claude |
 | [langgraph-workflow](python/projects/langgraph-workflow/) | LangGraph write, review and revise loop, using Claude |
 | [pydanticai-agent](python/projects/pydanticai-agent/) | PydanticAI agent with typed dependencies and output, using Claude |
