@@ -12,6 +12,7 @@ dependencies, so there is a single `pyproject.toml` here.
 | [004-streaming](004-streaming/) | Showing answers and tool calls as they happen, in a real chat |
 | [005-structured-output](005-structured-output/) | Getting a typed Python object back instead of text |
 | [006-agent-state](006-agent-state/) | Adding custom data to an agent's state |
+| [007-basic-guardrails](007-basic-guardrails/) | Blocking unwanted input and redacting sensitive data |
 
 ## What comes next
 
@@ -20,16 +21,16 @@ adjusted so each lesson builds on the one before.
 
 | Lesson | Topic |
 |---|---|
-| 007 | Runtime context: give tools the current user and other private data |
-| 008 | Middleware: change what happens around each model and tool call |
-| 009 | Human in the loop: approve risky tool calls before they run |
-| 010 | Context and guardrails: summarize long chats, block unwanted input |
-| 011 | Long-term memory: remember facts across conversations |
-| 012 | Retrieval (RAG): answer questions from your own documents |
-| 013 | MCP: use tools from external servers |
-| 014 | Multi-agent: split work between specialized agents |
-| 015 | Deep Agents: LangChain's ready-made agent with planning, files and subagents |
-| 016 | Tracing and evaluation: see what an agent did and measure how well |
+| 008 | Runtime context: give tools the current user and other private data |
+| 009 | Middleware: change what happens around each model and tool call |
+| 010 | Human in the loop: approve risky tool calls before they run |
+| 011 | Context: summarize long chats |
+| 012 | Long-term memory: remember facts across conversations |
+| 013 | Retrieval (RAG): answer questions from your own documents |
+| 014 | MCP: use tools from external servers |
+| 015 | Multi-agent: split work between specialized agents |
+| 016 | Deep Agents: LangChain's ready-made agent with planning, files and subagents |
+| 017 | Tracing and evaluation: see what an agent did and measure how well |
 
 ## Setup
 
